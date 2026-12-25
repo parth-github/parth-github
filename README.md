@@ -17,7 +17,7 @@ I lead data and platform engineering teams in a regulated financial environment.
 
 It proposes a design in which an AI agent can never see more data than the person it acts for, with two independent policy checks on every request. It also maps common agent threats to controls and defines six acceptance tests. The agent design is a proposal and has not been deployed. Written as an independent practitioner; views are my own.
 
-[![DOI: 10.5281/zenodo.25543788](https://zenodo.org/badge/DOI/10.5281/zenodo.25543788.svg)](https://doi.org/10.5281/zenodo.25543788) [![ORCID: 0009-0004-0403-8628](https://img.shields.io/badge/ORCID-0009--0004--0403--8628-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-0403-8628)
+[![DOI: 10.5281/zenodo.25543788](https://zenodo.org/badge/DOI/10.5281/zenodo.25543788.svg)](https://doi.org/10.5281/zenodo.25543788) [![OpenAIRE: Explore](https://img.shields.io/badge/OpenAIRE-Explore-2D72C4)](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25543788) [![ORCID: 0009-0004-0403-8628](https://img.shields.io/badge/ORCID-0009--0004--0403--8628-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-0403-8628)
 
 ## 🛠️ Tech stack
 
